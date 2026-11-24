@@ -1,0 +1,47 @@
+{
+  "project": "Product Visual Lab - MattBook Pro 16",
+  "week": "03",
+  "topic": "Autograd & Minimal Training Loop",
+  "environment": {
+    "os": "Windows-11-10.0.26100-SP0",
+    "python": "3.12.10",
+    "torch": "2.7.0+cu128",
+    "cuda_available": true,
+    "gpu_name": "NVIDIA GeForce RTX 5090",
+    "dtype": "torch.bfloat16"
+  },
+  "hyperparameters": {
+    "grid_res": 64,
+    "num_samples": 4096,
+    "hidden_dim": 64,
+    "steps": 800,
+    "lr": 0.01,
+    "seed": 20260916
+  },
+  "step_audit": {
+    "loss_grad_fn": "MseLossBackward0",
+    "weight_delta_after_backward": 0.0,
+    "weight_grad_max_after_backward": 0.007171630859375,
+    "weight_delta_after_optimizer_step": 0.01171875
+  },
+  "broken_graph_demos": {
+    "explicit_detach_grad_fn": "None",
+    "explicit_runtime_error": "element 0 of tensors does not require grad and does not have a grad_fn",
+    "silent_param_grad_is_none": true,
+    "silent_weight_delta_after_50_steps": 0.0,
+    "silent_losses_first_last": [
+      0.353515625,
+      0.353515625
+    ]
+  },
+  "healthy_metrics": {
+    "initial_mse": 0.353515625,
+    "final_mse": 0.0009918212890625,
+    "elapsed_sec": 1.029794200001561,
+    "peak_vram_mb": 18.83203125
+  },
+  "artifacts": [
+    "D:\\Coding\\advanced_comfyui\\WK03\\outputs\\week03_autograd\\week03_surface_comparison.png",
+    "D:\\Coding\\advanced_comfyui\\WK03\\outputs\\week03_autograd\\week03_loss_and_broken_graph.png"
+  ]
+}
