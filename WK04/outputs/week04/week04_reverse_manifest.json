@@ -1,0 +1,12 @@
+{
+  "week": "04",
+  "experiment": "training_vs_sampling_asymmetry",
+  "timesteps_T": 100,
+  "train_batch_size": 16,
+  "train_loss_mse": 0.996094,
+  "train_step_ms": 489.107,
+  "reverse_loop_ms": 64.326,
+  "nfe_training": 1,
+  "nfe_sampling": 100,
+  "artifact_png": "D:\\Coding\\advanced_comfyui\\WK04\\outputs\\week04\\week04_train_vs_sample.png"
+}
